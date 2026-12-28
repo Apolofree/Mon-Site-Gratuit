@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mon Site Gratuit — un site vitrine simple, responsive et facile à personnaliser.">
+    <title>Mon Site Gratuit</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigation principale">
+        <a class="brand" href="#accueil">Mon Site <span>Gratuit</span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#presentation">Présentation</a>
+          <a href="#projets">Projets</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="accueil">
+        <p class="eyebrow">Site vitrine · HTML, CSS et JavaScript</p>
+        <h1>Votre projet mérite une <span>belle présence en ligne.</span></h1>
+        <p class="hero-text">Une page claire et responsive pour présenter vos idées, vos projets et vous faire contacter. Sans dépendance externe, prêt à être personnalisé.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projets">Découvrir le site</a>
+          <a class="button button-secondary" href="#contact">Me contacter</a>
+        </div>
+      </section>
+
+      <section class="section container" id="presentation">
+        <div class="section-heading">
+          <p class="eyebrow">Présentation</p>
+          <h2>Simple à voir. Facile à modifier.</h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <p class="card-number">01</p>
+            <h3>Responsive</h3>
+            <p>Le site s’adapte aux Smartphones, tablettes et ordinateurs pour une lecture confortable partout.</p>
+          </article>
+          <article class="card">
+            <p class="card-number">02</p>
+            <h3>Léger</h3>
+            <p>Des fichiers simples et aucun framework lourd pour un chargement rapide et une maintenance facile.</p>
+          </article>
+          <article class="card">
+            <p class="card-number">03</p>
+            <h3>Personnable</h3>
+            <p>Les textes, les couleurs et les sections peuvent être adaptés facilement à votre identité.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projets">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Projets</p>
+            <h2>Des bases pour vos prochaines idées.</h2>
+          </div>
+          <div class="grid">
+            <article class="card">
+              <h3>Site vitrine</h3>
+              <p>Présentez votre activité avec une page claire qui met en avant vos services et vos coordonnées.</p>
+            </article>
+            <article class="card">
+              <h3>Portfolio</h3>
+              <p>Mettez en avant vos réalisations, vos compétences et vos expériences avec des projets à votre image.</p>
+            </article>
+            <article class="card">
+              <h3>Page de lancement</h3>
+              <p>Partagez votre prochaine idée avec une page simple avant le lancement de votre produit.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container contact" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Une idée ou un projet ?</h2>
+        <p>Échangez avec moi via mon profil GitHub.</p>
+        <a class="button button-primary" href="https://github.com/Apolofree" target="_blank" rel="noreferrer">Contacter via GitHub</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Mon Site Gratuit</p>
+        <a href="#accueil">Retour en haut</a>
+      </div>
+    </footer>
+  </body>
+</html>
