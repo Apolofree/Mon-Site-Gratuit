@@ -12,6 +12,6 @@ Ouvrez `index.html` dans un navigateur pour prévisualiser le site.
 
 ## GitHub Pages
 
-Le workflow `.github/workflows/pages.yml` publie le site après chaque push sur `main`.
+Le site est publié depuis la branche `main` avec GitHub Pages.
 
-Dans les réglages du dépôt, activez **Pages → Build and deployment → GitHub Actions** si ce n’est pas déjà fait.
+Dans les réglages du dépôt, configurez **Pages → Build and deployment → Deploy from a branch**, avec la branche `main` et le dossier `/`.
